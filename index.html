@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sorteador de Amigo Secreto</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="container">
+<h1>Sorteador de Amigo Secreto</h1>
+
+
+<section class="card">
+<h2>Participantes</h2>
+<div class="row">
+<input id="nameInput" type="text" placeholder="Adicione um nome" />
+<button id="addBtn">Adicionar</button>
+</div>
+<ul id="participantsList" class="list"></ul>
+<div class="row small">
+<button id="clearBtn" class="secondary">Limpar tudo</button>
+<button id="shuffleBtn" class="primary">Sortear</button>
+</div>
+</section>
+
+
+<section class="card" id="resultCard" hidden>
+<h2>Resultado</h2>
+<p id="resultNote">Clique em um participante para ver quem ele(a) tirou.</p>
+<ul id="resultList" class="list results"></ul>
+<div class="row small">
+<button id="revealAll" class="secondary">Revelar todos</button>
+<button id="exportJson" class="primary">Exportar JSON</button>
+</div>
+</section>
+
+
+<footer class="credits">Feito Por Joabe Junior— Salve os arquivos e abra <code>index.html</code></footer>
+</main>
+
+
+<script src="scripts/script.js"></script>
+</body>
+</html>
